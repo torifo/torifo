@@ -126,7 +126,7 @@
 |Repository|Theme|Lang|Live|
 |:--|:--|:--|:--|
 |[tatemd](https://github.com/torifonium/tatemd)|縦書き Markdown をすぐプレビューして、そのまま PDF にする。Web / VS Code 拡張 / npm|TypeScript|[▶](https://torifonium.github.io/tatemd/)|
-|[triptych-oss](https://github.com/torifonium/triptych-oss)|小説・漫画・アニメを1つの作品として追いかける、手元で動かす PWA|TypeScript|—|
+|[triptych-oss](https://github.com/torifonium/triptych-oss)|小説・漫画・アニメを1つの作品として追いかける、手元で動かす PWA|Python|—|
 |[hanabi-canvas-app](https://github.com/torifo/hanabi-canvas-app)|光・音・匿名の気配を重ねる、夜のアンビエントキャンバス|TypeScript|[▶](https://hanabi-canvas.riumu.net)|
 |[sanju-shogi-game](https://github.com/torifo/sanju-shogi-game)|駒の高さを秘密に決めてから指す、9×9×3層の立体将棋|TypeScript|[▶](https://torifo.github.io/sanju-shogi-game/)|
 |[ritou](https://github.com/torifo/ritou)|日本の島の名前から都道府県を引く辞書（1,136語・CC0）|Data|—|
