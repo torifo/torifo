@@ -69,11 +69,10 @@
 
 ## 📊 GitHub Stats
 
-<!-- ① 継続性：streak-stats.demolab.com が応答停止中のため一時無効化。復旧したらコメントを外す
+<!-- ① 継続性 -->
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=torifo&theme=radical&hide_border=true&date_format=%5BY.%5Dn.j&locale=ja" />
 </div>
--->
 
 <br>
 
@@ -92,10 +91,11 @@
 
 <br>
 
-<!-- ④ 波形：日次の活動パターンを面グラフで締める -->
+<!-- ④ 波形：github-readme-activity-graph.vercel.app が停止中（402）のため一時無効化。復旧したらコメントを外す
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=torifo&theme=radical&hide_border=true&area=true" width="100%"/>
 </div>
+-->
 
 ---
 
@@ -112,19 +112,24 @@
 |[dialect-pouch-webapp](https://github.com/torifo/dialect-pouch-webapp)|日本各地の方言・言い回しを調べ・眺め・変換して遊べる|Elixir / Phoenix LiveView|[▶](https://dialect-pouch.riumu.net)|
 |[http-anatomy-web](https://github.com/torifo/http-anatomy-web)|HTML だけで画面の複数箇所を OOB swap で完全同期する HATEOAS 体感教材|Go / HTMX|[▶](https://http-anatomy.riumu.net)|
 |[reachtrail-app](https://github.com/torifo/reachtrail-app)|基準地点から足を伸ばした距離を、ログとして刻む|Dart / Flutter|[▶](https://app.reachtrail.riumu.net)|
-|[plancel-app](https://github.com/torifo/plancel-app)|仮押さえ予約とキャンセル期限の管理台帳。1件確定で残り候補を自動要キャンセル化し、料率境界の直前に損失額つきで通知|TypeScript / Deno|—|
+|[plancel-app](https://github.com/torifo/plancel-app)|仮押さえ予約とキャンセル期限の管理台帳。1件確定で残り候補を自動要キャンセル化し、料率境界の直前に損失額つきで通知|TypeScript / Deno|[▶](https://plancel-app.torifo.deno.net/#demo)|
 |[n0vamux-deck](https://github.com/torifo/n0vamux-deck)|HoYoverse 作品のライブ壁紙をマルチモニタで扱う macOS アプリ|Swift|—|
 |[slack-times-butler-bot](https://github.com/torifo/slack-times-butler-bot)|times に流した言葉を、資産に変える執事|Python|—|
 |[frelocator](https://github.com/torifo/freeslot-allocator-app)|自由時間を、計画に変える。そして、振り返れる形で残す|Dart / Flutter|[▶](https://app.frelocator.riumu.net/)|
-|[ambiguous-3d-studio](https://github.com/torifo/ambiguous-3d-studio)|2〜3方向からの投影シルエットを同時に満たす錯視立体を、ブラウザ上で生成・体験し STL 出力する|TypeScript|🚧 開発中|
+|[ambiguous-3d-studio](https://github.com/torifo/ambiguous-3d-studio)|2〜3方向からの投影シルエットを同時に満たす錯視立体を、ブラウザ上で生成・体験し STL 出力する|TypeScript|[▶](https://torifo.github.io/ambiguous-3d-studio/)|
 
 > 🖥 稼働状況は [**opulse-monitor**](https://opulse-monitor.torifo.deno.net) で1画面にまとめています。
 
 <details>
-<summary><b>その他のプロダクト（29）</b></summary>
+<summary><b>その他のプロダクト（34）</b></summary>
 
 |Repository|Theme|Lang|Live|
 |:--|:--|:--|:--|
+|[tatemd](https://github.com/torifonium/tatemd)|縦書き Markdown をすぐプレビューして、そのまま PDF にする。Web / VS Code 拡張 / npm|TypeScript|[▶](https://torifonium.github.io/tatemd/)|
+|[triptych-oss](https://github.com/torifonium/triptych-oss)|小説・漫画・アニメを1つの作品として追いかける、手元で動かす PWA|TypeScript|—|
+|[hanabi-canvas-app](https://github.com/torifo/hanabi-canvas-app)|光・音・匿名の気配を重ねる、夜のアンビエントキャンバス|TypeScript|[▶](https://hanabi-canvas.riumu.net)|
+|[sanju-shogi-game](https://github.com/torifo/sanju-shogi-game)|駒の高さを秘密に決めてから指す、9×9×3層の立体将棋|TypeScript|[▶](https://torifo.github.io/sanju-shogi-game/)|
+|[ritou](https://github.com/torifo/ritou)|日本の島の名前から都道府県を引く辞書（1,136語・CC0）|Data|—|
 |[meme-fortress-www](https://github.com/torifo/meme-fortress-www)|インターネットのくだらなさを、面白おかしくに展示する|Rust|[▶](https://torifo.github.io/meme-fortress-www/)|
 |[webgl-design](https://github.com/torifo/webgl-design)|水面が揺れるように、インタラクションがデザインになる。3ライブラリ比較レポート|HTML|[▶](https://torifo.github.io/webgl-design/webgl.htm)|
 |[vertcut-cli](https://github.com/torifo/vertcut-cli)|GPX/位置ログから獲得標高・勾配・ラップ・SVG標高プロファイルを生成する単一バイナリCLI|Zig|[▶](https://torifo.github.io/vertcut-cli/)|
@@ -166,7 +171,7 @@
 |Scope|Count|Notes|
 |:----|:----|:----|
 |**Public**|120 以上|OSS / portfolio / released personal projects|
-|**Private（非公開）**|25 以上|開発中のプロダクト・実験・アーカイブ|
+|**Private（非公開）**|30 以上|開発中のプロダクト・実験・アーカイブ|
 |**Total**|150 以上|`@torifo` 配下の全リポジトリ|
 |**Organization**|—|[@techub-organization](https://github.com/techub-organization) へ一部移管|
 
@@ -185,6 +190,7 @@
 |Organization|Repository|
 |:-----------|:---------|
 |[@techub-organization](https://github.com/techub-organization)|[tech-atrium-wiki](https://github.com/techub-organization/tech-atrium-wiki) / [techub-lp](https://github.com/techub-organization/techub-lp) など|
+|[@torifonium](https://github.com/torifonium)|[tatemd](https://github.com/torifonium/tatemd) / [triptych-oss](https://github.com/torifonium/triptych-oss)（個人の公開 OSS）|
 
 > 📌 詳細は [**ポートフォリオ**](https://portorifo.riumu.net) をご覧ください。
 
