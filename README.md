@@ -12,6 +12,8 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-portorifo.riumu.net-7928CA?style=for-the-badge&logo=astro&logoColor=white)](https://portorifo.riumu.net)
 [![Dashboard](https://img.shields.io/badge/Dashboard-opulse--monitor-000000?style=for-the-badge&logo=deno&logoColor=white)](https://opulse-monitor.torifo.deno.net)
+[![Zenn](https://img.shields.io/badge/Zenn-zennrium-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white)](https://zenn.dev/torifo)
+[![Qiita](https://img.shields.io/badge/Qiita-qiitarium-55C500?style=for-the-badge&logo=qiita&logoColor=white)](https://qiita.com/qiitarium)
 [![Dev Mail](https://img.shields.io/badge/Dev%20Mail-progbot.clover%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:progbot.clover@gmail.com)
 
 </div>
