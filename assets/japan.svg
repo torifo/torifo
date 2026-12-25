@@ -57,10 +57,10 @@ text{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Goth
 <path fill="#26a641" style="animation-delay:1.44s" d="M363.6 365.9h5.6v5.6h-5.6zM370.5 345.2h5.6v5.6h-5.6zM370.5 352.1h5.6v5.6h-5.6zM370.5 359h5.6v5.6h-5.6zM370.5 365.9h5.6v5.6h-5.6zM370.5 372.8h5.6v5.6h-5.6zM377.4 345.2h5.6v5.6h-5.6zM377.4 352.1h5.6v5.6h-5.6z"/>
 <path fill="#2ea043" style="animation-delay:1.50s" d="M349.8 359h5.6v5.6h-5.6zM349.8 365.9h5.6v5.6h-5.6zM349.8 372.8h5.6v5.6h-5.6zM349.8 379.7h5.6v5.6h-5.6zM356.7 365.9h5.6v5.6h-5.6zM356.7 372.8h5.6v5.6h-5.6zM363.6 372.8h5.6v5.6h-5.6zM363.6 379.7h5.6v5.6h-5.6z"/>
 </g>
-<!-- 鳥取に行ったら：次の path を fill="#2ea043" だけにし、その下の線と「鳥取だけ、まだ」を消して、46 を 47 に直す -->
+<!-- 鳥取に行ったら：次の path を fill="#2ea043" だけにし、その下の線と「鳥取だけまだ」を消して、46 を 47 に直す -->
 <path fill="none" stroke="#30363d" stroke-width="1.4" d="M622 376V328L654 308H736"/>
 <path fill="#161b22" stroke="#e3b341" stroke-width="1.4" d="M418.8 276.2h5.6v5.6h-5.6zM425.7 276.2h5.6v5.6h-5.6zM432.6 276.2h5.6v5.6h-5.6z"/>
 <path fill="none" stroke="#e3b341" stroke-width="1.4" d="M428.5 272.2V256.2"/>
-<text x="450.5" y="248.2" text-anchor="end" font-size="24" font-weight="600" fill="#e3b341">鳥取だけ、まだ</text>
+<text x="450.5" y="248.2" text-anchor="end" font-size="24" font-weight="600" fill="#e3b341">鳥取だけまだ</text>
 <text x="32" y="368" font-size="25" fill="#9da7b3"><tspan font-size="46" font-weight="700" fill="#39d353">46</tspan> / 47都道府県</text>
 </svg>
