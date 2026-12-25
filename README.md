@@ -156,7 +156,7 @@
 |[astral-drive](https://github.com/torifo/astral-drive)|ストレージの奥に眠る巨大ディレクトリを、数秒で炙り出す|Go|—|
 |[java-game-RetroShootingGame.Genshin_Impact-Style](https://github.com/torifo/java-game-RetroShootingGame.Genshin_Impact-Style)|雷電将軍と、Javaで弾幕を張る|Java|—|
 |[jgeo](https://github.com/torifo/jgeo)|47都道府県を、街角の景色から言い当てる|JavaScript|[▶](https://jgeo.opus.riumu.net)|
-|[wanderpath-journey](https://github.com/torifo/wanderpath-journey)|旅の記録を、地図に重ねて残す|TypeScript|[▶](https://wanderpath-journey.megu.riumu.net)|
+|wanderpath-journey|旅の記録を、地図に重ねて残す|TypeScript|[▶](https://wanderpath-journey.megu.riumu.net)|
 |[discord-vc-watcher-bot](https://github.com/torifo/discord-vc-watcher-bot)|寝落ちを検知して、そっとボイスチャンネルから退席させる|Python|—|
 |[cataloger-shelf](https://github.com/torifo/cataloger-shelf)|作った作品を、棚に並べるように記録する|PHP|—|
 
