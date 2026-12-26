@@ -1,0 +1,38 @@
+name: Update map
+
+# README の日本地図を、いまの Instagram の投稿数で塗り直す。投稿は torifo/portfolio-astro が毎日取り込んでいる。
+on:
+  schedule:
+    # 毎日 12:17（JST）。portfolio-astro の取り込み（深夜に起動、遅いと 9 時ごろ）が終わったあと
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: map
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: torifo/portfolio-astro
+          path: portfolio
+          sparse-checkout: |
+            data/journey
+            data/ontology
+            scripts
+      - name: Repaint the map
+        shell: bash   # pipefail を付ける（tee が失敗を隠さないように）
+        run: python3 scripts/japan_map.py portfolio | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit when the map changed
+        run: |
+          git diff --quiet -- README.md assets/japan.svg && { echo "色は変わらない"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(map): 投稿数に合わせて地図を塗り直す / Repaint the map from the latest posts" -- README.md assets/japan.svg
+          git push
