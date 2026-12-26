@@ -22,10 +22,7 @@ jobs:
         with:
           repository: torifo/portfolio-astro
           path: portfolio
-          sparse-checkout: |
-            data/journey
-            data/ontology
-            scripts
+          sparse-checkout: data/journey
       - name: Repaint the map
         shell: bash   # pipefail を付ける（tee が失敗を隠さないように）
         run: python3 scripts/japan_map.py portfolio | tee -a "$GITHUB_STEP_SUMMARY"

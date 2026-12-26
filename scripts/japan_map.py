@@ -3,54 +3,31 @@
 
   python3 scripts/japan_map.py <portfolio-astro のフォルダ>
 
-毎日 .github/workflows/map.yml が流す。投稿と行った県は torifo/portfolio-astro の data/journey を読む。
+毎日 .github/workflows/map.yml が流す。投稿の市区町村と行った県は torifo/portfolio-astro の data/journey を読む。
 色は数そのものでなく順位で決める：投稿のあるマスを少ない順に並べ、4 つに分ける。
 """
 import collections, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 P = pathlib.Path(sys.argv[1]).expanduser()
-sys.path[:0] = [str(P / 'scripts/journey'), str(P / 'scripts/ontology')]
-import build_municipality_maps as B
 
 W, H, SIZE, Y0 = 760, 400, 5.6, 14
 COLORS = ['#113d24', '#1f7a35', '#2fa84a', '#56d364', '#a5f3ab']   # 投稿なし（行った県の地の色）、少ない順に 4 段
 
 
 def load(name):
-    return json.loads((P / 'data' / name).read_text(encoding='utf-8'))
-
-
-def place(post, prefs, munis, pref_names):
-    """表に無い新しい投稿の市区町村を、本文の地名から決める（決め方は portfolio-astro と同じ）"""
-    if not prefs:
-        return None
-    text = B.body_of(post) + B.short_tags_of(post)
-    return next((c for word, c in B.KNOWN_PLACES.items() if word in text), None) or next(
-        filter(None, (B.match_by_name(munis, t, prefs, pref_names) for t in (B.date_line_place_of(post), B.body_of(post), B.short_tags_of(post)))), None)
+    return json.loads((P / 'data/journey' / name).read_text(encoding='utf-8'))
 
 
 def count_cells(muni):
-    prefs = [p for r in load('journey/prefectures.json')['regions'] for p in r['prefectures']]
-    pref_names = {re.sub('[都府県]$', '', p['name']) for p in prefs}
-    # 政令指定都市は市でまとめる（表と同じ）。東京 23 区だけ区のまま
-    munis = {m['code'][:5]: {'name': m['name'], 'pref': m['prefCode']} for m in load('ontology/municipalities.json')
-             if not m['code'].startswith(m['prefCode'] + '000') and (m['prefCode'] == '13' or not m['name'].endswith('区'))}
-    table, resolved = load('journey/post_municipalities.json')['posts'], load('journey/resolved.json')['posts']
-    count, unplaced, off = collections.Counter(), 0, collections.Counter()
-    for post in load('journey/posts.json')['posts']:
-        found = resolved.get(post['id'], {})
-        if found.get('hidden'):
-            continue
-        code = table.get(post['id']) or place(post, set(found.get('prefCodes', [])), munis, pref_names)
-        if not code:
-            unplaced += 1
-        elif code not in muni:
-            off[munis.get(code, {}).get('name', code)] += 1
+    count, off = collections.Counter(), collections.Counter()
+    for code, n in collections.Counter(load('post_municipalities.json')['posts'].values()).items():
+        if code in muni:
+            count[muni[code]] += n
         else:
-            count[muni[code]] += 1
-    print(f'地図に入れた投稿 {count.total()} 件・市区町村が決まらない {unplaced} 件・地図に無い島 {dict(off)}')
-    return count, prefs
+            off[code] += n
+    print(f'地図に入れた投稿 {count.total()} 件・地図に無い島（市区町村コード） {dict(off)}')
+    return count
 
 
 def levels(count):
@@ -113,7 +90,8 @@ text{{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Got
 
 def main():
     data = json.loads(pathlib.Path(__file__).with_name('japan_cells.json').read_text())
-    count, prefs = count_cells(data['muni'])
+    count = count_cells(data['muni'])
+    prefs = [p for r in load('prefectures.json')['regions'] for p in r['prefectures']]
     alt, svg = draw(data['cells'], levels(count), prefs)
     (ROOT / 'assets/japan.svg').write_text(svg, encoding='utf-8')
     readme = ROOT / 'README.md'
