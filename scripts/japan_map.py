@@ -14,7 +14,7 @@ sys.path[:0] = [str(P / 'scripts/journey'), str(P / 'scripts/ontology')]
 import build_municipality_maps as B
 
 W, H, SIZE, Y0 = 760, 400, 5.6, 14
-COLORS = ['#113d24', '#238636', '#3fb950', '#7ee787', '#d8ffdc']   # 投稿なし（行った県の地の色）、少ない順に 4 段
+COLORS = ['#113d24', '#1f7a35', '#2fa84a', '#56d364', '#a5f3ab']   # 投稿なし（行った県の地の色）、少ない順に 4 段
 
 
 def load(name):
@@ -81,11 +81,13 @@ def draw(cells, lv, prefs):
     for p in todo:
         cs = [(x, y) for x, y, c in cells if c == p['code']]
         tx, ty = sum(x for x, _ in cs) / len(cs) + SIZE / 2, top[p['code']]
-        rest += (f'<path fill="#161b22" stroke="#e3b341" stroke-width="1.4" d="{box(cs)}"/>\n'
-                 f'<path fill="none" stroke="#e3b341" stroke-width="1.4" d="M{f(tx)} {f(ty - 4)}V{f(ty - 20)}"/>\n'
+        x0, y0, x1, y1 = min(cs)[0] - .6, ty - .6, max(cs)[0] + SIZE + .6, max(y for _, y in cs) + SIZE + .6
+        # 黒く抜いて、県をひとまとめに細い線で囲む（マスごとに太い線で囲むと、小さい表示で中が隣の県の緑に見えた）
+        rest += (f'<path fill="#000" stroke="#e3b341" stroke-width=".7" d="M{f(x0)} {f(y0)}H{f(x1)}V{f(y1)}H{f(x0)}z"/>\n'
+                 f'<path fill="none" stroke="#e3b341" stroke-width=".8" d="M{f(tx)} {f(ty - 4)}V{f(ty - 20)}"/>\n'
                  f'<text x="{f(tx + 22)}" y="{f(ty - 28)}" text-anchor="end" font-size="24" font-weight="600" fill="#e3b341">{p["shortName"]}だけまだ</text>\n')
     done = 47 - len(todo)
-    alt = (f'草のマスで描いた日本地図。47都道府県のうち{done}に行った。' + ''.join(f'{p["shortName"]}だけ空いている。' for p in todo)
+    alt = (f'草のマスで描いた日本地図。47都道府県のうち{done}に行った。' + ''.join(f'{p["shortName"]}だけ黒く抜けていて、まだ行っていない。' for p in todo)
            + '緑が明るいマスほど Instagram の投稿が多い。旅と映画で見つけたアイディアをアプリにする')
     legend = ''.join(f'<rect x="{64 + i * 22}" y="289" width="18" height="18" rx="2" fill="{c}"/>' for i, c in enumerate(COLORS))
     return alt, f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
