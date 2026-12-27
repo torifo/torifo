@@ -3,8 +3,9 @@ name: Update map
 # README の日本地図を、いまの Instagram の投稿数で塗り直す。投稿は torifo/portfolio-astro が毎日取り込んでいる。
 on:
   schedule:
-    # 毎日 12:17（JST）。portfolio-astro の取り込み（深夜に起動、遅いと 9 時ごろ）が終わったあと
-    - cron: '17 3 * * *'
+    # 毎日 12:17・18:17・0:17（JST）。portfolio-astro の取り込み（深夜に起動、遅いと 9 時ごろ）が終わったあと
+    # GitHub は混むと予約を捨てる（12/27 の 12:17 は動かなかった）ので 3 回にする。色が変わらない回は何もしない
+    - cron: '17 3,9,15 * * *'
   workflow_dispatch:
 
 permissions:
