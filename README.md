@@ -10,7 +10,7 @@
 - **[フライトレット](https://flitelet.riumu.net/)** — 飛行機の旅の準備から帰ったあとの記録まで、1冊にまとめる　`Lit` `PWA`
 - **[Plancel](https://plancel-app.torifo.deno.net/#demo)** — 仮押さえした予約の期限を見張り、キャンセル料が上がる前に知らせる　`Deno` `TypeScript`
 - **[シクティ](https://shikuty.opus.riumu.net)** — 都道府県と市区町村のピースで遊ぶ、日本地図のジグソーパズル　`TypeScript`
-- **[aloft](https://torifo.github.io/aloft-webgpu/)** — 実際の標高から起こした地形の上を、滑空してめぐる（パソコンの Chrome 向け）　`WebGPU`
+- **[aloft](https://torifo.github.io/aloft-webgpu/)** — 実際の標高から起こした地形の上を、滑空してめぐる（パソコン向け）　`WebGPU`
 
 ### ことばと物語
 
