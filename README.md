@@ -1,30 +1,17 @@
-<img src="assets/japan.svg" width="100%" alt="草のマスで描いた日本地図。47都道府県のうち46に行った。鳥取だけ黒く抜けていて、まだ行っていない。緑が明るいマスほど Instagram の投稿が多い。旅と映画で見つけたアイディアをアプリにする">
+<a href="https://portorifo.riumu.net/#journey"><img src="assets/japan.svg" width="100%" alt="草のマスで描いた日本地図。47都道府県のうち46に行った。鳥取だけ黒く抜けていて、まだ行っていない。緑が明るいマスほど Instagram の投稿が多い。旅と映画で見つけたアイディアをアプリにする"></a>
 
-個人開発者です。Web アプリのほかに、スマホやデスクトップのアプリ、CLI も作っています。
+個人開発者です。旅と映画で見つけたアイディアを、Web・スマホ・デスクトップのアプリや CLI にしています。
 
-**[ポートフォリオ](https://portorifo.riumu.net)**&nbsp;・ [Zenn](https://zenn.dev/torifo)&nbsp;・ [Qiita](https://qiita.com/qiitarium)&nbsp;・ [X&#8288;（Twitter）](https://x.com/140rium)&nbsp;・ [YouTube](https://www.youtube.com/@short_rium)
+### [ポートフォリオを見る →](https://portorifo.riumu.net)
 
-### 旅から生まれた
+- **[作品](https://portorifo.riumu.net/#opus)** — 画面の写真と説明を、1 件ずつのページで
+- **[旅](https://portorifo.riumu.net/#journey)** — 上の地図の続き。行った県と、旅ごとの写真
+- **[記事](https://portorifo.riumu.net/#articles)** — Zenn と Qiita に書いた、つくった理由や手順
+- **[技術](https://portorifo.riumu.net/#skills)**・**[経歴](https://portorifo.riumu.net/#about)** — 使っている言語や道具と、これまでのこと
 
-- **[旅の軌跡](https://wanderpath-journey.megu.riumu.net/)** — 旅の記録を、地図に重ねて残す　`Rails` `React` `PostGIS`
-- **[フライトレット](https://flitelet.riumu.net/)** — 飛行機の旅の準備から帰ったあとの記録まで、1冊にまとめる　`Lit` `PWA`
-- **[Plancel](https://plancel-app.torifo.deno.net/#demo)** — 仮押さえした予約の期限を見張り、キャンセル料が上がる前に知らせる　`Deno` `TypeScript`
-- **[シクティ](https://shikuty.opus.riumu.net)** — 都道府県と市区町村のピースで遊ぶ、日本地図のジグソーパズル　`TypeScript`
-- **[aloft](https://torifo.github.io/aloft-webgpu/)** — 実際の標高から起こした地形の上を、滑空してめぐる（パソコン向け）　`WebGPU`
+作品をすぐに触るなら[作品をめぐる列車](https://torifo.github.io/)へ。いま動いているかは [opulse](https://opulse-monitor.torifo.deno.net) で見られます。
 
-### ことばと物語
-
-- **[TATEmd](https://torifonium.github.io/tatemd/)** — 縦書きの Markdown をすぐに見て、そのまま PDF にする　`TypeScript`
-- **[ノヴェディタ](https://torifo.github.io/noveditor/)** — 小説とエッセイを書くためのエディタ。通信がなくても使える　`Svelte` `Kotlin`
-- **[方言ポーチ](https://dialect-pouch.riumu.net)** — 日本各地の方言を、調べて、眺めて、変換して遊ぶ　`Elixir` `Phoenix`
-
-### 仕組みで遊ぶ
-
-- **[Ambiguous 3D Studio](https://torifo.github.io/ambiguous-3d-studio/)** — 見る向きで形が変わる立体を作り、STL で書き出す　`TypeScript`
-- **[HTMX解剖室](https://http-anatomy.riumu.net)** — HTML だけで画面が書き換わる仕組みを、触って確かめる　`Go` `htmx`
-- **[三重将棋](https://torifo.github.io/sanju-shogi-game/)** — 9×9の盤を3層に重ねた、立体の将棋　`TypeScript`
-
-ほかの作品は[ポートフォリオ](https://portorifo.riumu.net)に、いま動いているかは [opulse](https://opulse-monitor.torifo.deno.net) にまとめています。
+[Zenn](https://zenn.dev/torifo)&nbsp;・ [Qiita](https://qiita.com/qiitarium)&nbsp;・ [X&#8288;（Twitter）](https://x.com/140rium)&nbsp;・ [YouTube](https://www.youtube.com/@short_rium)
 
 ---
 
